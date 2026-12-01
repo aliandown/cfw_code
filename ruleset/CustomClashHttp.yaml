@@ -1,4 +1,6 @@
 payload:
+  # 暴雪游戏
+  - DOMAIN-SUFFIX,easebar.com:443
   # 家宽解析
   - DOMAIN-SUFFIX,87638756.xyz
   # 测试连通性
