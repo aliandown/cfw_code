@@ -2,6 +2,9 @@ payload:
   # 所有的下载前娺转国内下载
   - DOMAIN-KEYWORD,download.
   - DOMAIN,assets.hellovmos.com
+  # 暴雪下载
+  - DOMAIN,g67ena-111.gph.easebar.com
+  - DOMAIN,g67ena-13.gph.easebar.com
   # 微软下载（谷歌转中国下载）
   - DOMAIN,software.download.prss.microsoft.com
   # APKpure
