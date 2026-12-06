@@ -43,6 +43,7 @@ payload:
   - DOMAIN-SUFFIX,maxstream.org
   - DOMAIN-KEYWORD,streamtape
   - DOMAIN-SUFFIX,vdcdn.top
+  - DOMAIN-SUFFIX,bitesizedability.com
   # xvideo 服务器IP范围
   - DOMAIN-SUFFIX,xvideos.com
   # XNXX
