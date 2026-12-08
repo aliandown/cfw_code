@@ -6,7 +6,7 @@ payload:
   - DOMAIN-KEYWORD,adx.
   - DOMAIN-KEYWORD,-gtc.
   - DOMAIN-KEYWORD,-conf.
-  - DOMAIN-KEYWORD,-static.oss-
+  #- DOMAIN-KEYWORD,-static.oss-
   - DOMAIN-KEYWORD,toblog.
   - DOMAIN-KEYWORD,tobapplog.
   - DOMAIN-KEYWORD,.adintl.
