@@ -1,23 +1,5 @@
 # NAME: Developer
 payload:
-  - DOMAIN,www.transunion.hk
-  - DOMAIN,hongkongairport.com
-  - DOMAIN,www.visa.com.hk
-  - DOMAIN,icook.hk
-  - DOMAIN,jebsen.com
-  - DOMAIN,www.hthkh.com
-  - DOMAIN,www.caritas.org.hk
-  - DOMAIN,www.aeon.com.hk
-  - DOMAIN,news.cathaypacific.com
-  - DOMAIN,foodpanda.hk
-  - DOMAIN,www.stheadline.com
-  - DOMAIN,www.mplus.org.hk
-  - DOMAIN,yesstyle.com
-  - DOMAIN,jobsdb.com
-  - DOMAIN,www.yata.hk
-  - DOMAIN,pfizer.com.hk
-  - DOMAIN,cyberport.com.hk
-  - DOMAIN,ln.edu.hk
   # 洛雪音乐
   #- DOMAIN-SUFFIX,onrender.com
   #- DOMAIN-SUFFIX,awaw.cc
