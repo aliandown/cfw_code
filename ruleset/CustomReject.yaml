@@ -51,7 +51,7 @@ payload:
   - DOMAIN-SUFFIX,media.apkpure.com
   - DOMAIN-KEYWORD,apkpure-ads
   # 抖音
-  - DOMAIN-SUFFIX,ndcpp.com
+  - DOMAIN,down-updatekh16.hbttl.cn
   # 关联的 Google 广告系统 (APKPure 主要来源)
   - DOMAIN-SUFFIX,googleads.g.doubleclick.net
   - DOMAIN-SUFFIX,pagead2.googlesyndication.com
